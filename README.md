@@ -1,5 +1,1 @@
 - 👋 Hi, I'm @Xx-uniquedev-xX  
-- 💻 Backend developer working with Node.js, Vue.js, and AI integrations
-- 🔧 Currently building health tracking systems and experimenting with LLM workflows
-- 🌱 Learning to balance code and real life (work in progress)
-- 🏗️ Check out my AI Diary System - turning ADHD morning brain fog into actionable insights
